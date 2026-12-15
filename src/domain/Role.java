@@ -1,2 +1,6 @@
-package domain;public enum Role {
+package domain;
+
+public enum Role {
+    STUDENT,
+    ADMIN
 }
